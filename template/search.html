@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>PySearch</title>
+
+        <style>body{
+            font-family:Arial,sans-serif;
+            max-width:760px;
+            margin:15vh auto;
+            padding:24px;
+        }
+            h1{
+                font-size:42px;
+                margin-bottom:8px
+            }
+            form{
+                display:flex;
+                gap:10px;
+                margin-top:28px
+            }
+            input{
+                flex:1;
+                padding:14px 16px;
+                border:1px solid;
+                border-radius:24px;
+                font-size:16px
+            }
+            button{
+                padding:0 24px;
+                border:0;
+                border-radius:24px;
+                font-size:16pxa
+                }
+        </style>
+    </head>
+    <body>
+        <h1>PySearch</h1>
+        <p>Search pages you have crawled into the local index.</p>
+        <form action="{{ url_for('results') }}" method="post">
+            <input name="query" placeholder="Search indexed pages" autofocus required>
+                <button type="submit">
+                Search
+                </button>
+        </form>
+    </body>
+</html>
+
